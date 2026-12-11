@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cao Khắc Quân | Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Đốm sáng nền tạo chiều sâu -->
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- Thanh điều hướng (Flexbox) -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">CKQ<span>.</span></a>
+      <nav class="menu">
+        <a href="#about">Giới thiệu</a>
+        <a href="#skills">Kỹ năng</a>
+        <a href="#projects">Dự án</a>
+        <a href="#gallery">Khoảnh khắc</a>
+        <a href="#contact">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (CSS Grid 2 cột) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">✨ Portfolio Cá Nhân</span>
+          <h1>Xin chào, mình là <span class="gradient-text">Cao Khắc Quân</span></h1>
+          <p>
+            Sinh viên Công nghệ Thông tin • Thiết kế giao diện Web hiện đại, xử lý ảnh số với Python OpenCV và quản trị cơ sở dữ liệu.
+          </p>
+          <div class="btn-group">
+            <a href="#projects" class="btn btn-primary">Khám phá dự án</a>
+            <a href="#contact" class="btn btn-glass">Liên hệ ngay</a>
+          </div>
+        </div>
+
+        <!-- Thẻ Profile kính mờ (Glassmorphism) -->
+        <div class="profile-card">
+          <div class="avatar-ring">
+            <img
+              src="anh.png"
+              alt="Ảnh đại diện Cao Khắc Quân"
+              class="avatar-img"
+            />
+          </div>
+          <h3>Cao Khắc Quân</h3>
+          <p class="location">📍 Vinh, Nghệ An</p>
+          <div class="status">
+            <span class="dot"></span> Sẵn sàng kết nối & học hỏi
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Giới thiệu (CSS Grid 2 cột) -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <img
+            src="anh2.jpg"
+            alt="Góc làm việc lập trình"
+            class="about-img"
+          />
+        </div>
+        <div class="glass-box">
+          <span class="section-tag">Về bản thân</span>
+          <h2>Đam mê công nghệ & tư duy tối giản</h2>
+          <p>
+            Mình yêu thích việc xây dựng các trang web gọn gàng, tốc độ nhanh và hiển thị mượt mà trên mọi thiết bị bằng HTML5, CSS Grid và Flexbox. Bên cạnh phát triển web, mình còn nghiên cứu xử lý ảnh bằng Python và thiết kế cơ sở dữ liệu quan hệ.
+          </p>
+          <div class="mini-stats">
+            <div>
+              <strong>HTML / CSS</strong>
+              <span>Grid & Flexbox</span>
+            </div>
+            <div>
+              <strong>Python</strong>
+              <span>OpenCV Vision</span>
+            </div>
+            <div>
+              <strong>Database</strong>
+              <span>SQL Server / MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kỹ năng (CSS Grid tự co giãn) -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Chuyên môn</span>
+          <h2>Kỹ năng nổi bật</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="glass-box skill-card">
+            <div class="icon-box">🎨</div>
+            <h3>Frontend & UI Design</h3>
+            <p>Xây dựng bố cục chuẩn với HTML5, CSS3 (Grid, Flexbox, Responsive), tối ưu trải nghiệm người dùng.</p>
+          </div>
+
+          <div class="glass-box skill-card">
+            <div class="icon-box">🐍</div>
+            <h3>Lập trình & Xử lý ảnh</h3>
+            <p>Phát triển script tự động hóa và xử lý, trích xuất đặc trưng hình ảnh bằng Python & OpenCV.</p>
+          </div>
+
+          <div class="glass-box skill-card">
+            <div class="icon-box">🗄️</div>
+            <h3>Cơ sở dữ liệu</h3>
+            <p>Thiết kế mô hình ERD, chuẩn hóa bảng, viết truy vấn và Stored Procedure trên SQL Server, MySQL.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dự án (CSS Grid + Flexbox Card) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Sản phẩm</span>
+          <h2>Dự án tiêu biểu</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="https://picsum.photos/id/111/600/380" alt="Khac Quan Rental" />
+            </div>
+            <div class="project-content">
+              <div class="tags">
+                <span>HTML5</span>
+                <span>CSS Grid</span>
+                <span>Responsive</span>
+              </div>
+              <h3>Khac Quan Rental</h3>
+              <p>Giao diện giới thiệu dịch vụ thuê xe máy trực tuyến với bố cục hiện đại, tối ưu cho điện thoại.</p>
+              <a href="#" class="card-link">Xem chi tiết →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="https://picsum.photos/id/180/600/380" alt="Xử lý ảnh OpenCV" />
+            </div>
+            <div class="project-content">
+              <div class="tags">
+                <span>Python</span>
+                <span>OpenCV</span>
+              </div>
+              <h3>Xử lý ảnh OpenCV</h3>
+              <p>Ứng dụng lọc nhiễu, phân vùng và nhận diện đặc trưng hình ảnh phục vụ bài tập chuyên ngành.</p>
+              <a href="#" class="card-link">Xem chi tiết →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="https://picsum.photos/id/160/600/380" alt="Hệ thống QLBHS" />
+            </div>
+            <div class="project-content">
+              <div class="tags">
+                <span>SQL Server</span>
+                <span>ERD</span>
+              </div>
+              <h3>Hệ thống dữ liệu QLBHS</h3>
+              <p>Thiết kế cơ sở dữ liệu quan hệ hoàn chỉnh kèm các ràng buộc toàn vẹn và thủ tục lưu trữ.</p>
+              <a href="#" class="card-link">Xem chi tiết →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Khoảnh khắc / Sở thích -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Góc cá nhân</span>
+          <h2>Khoảnh khắc & Sở thích</h2>
+        </div>
+
+        <div class="grid-3">
+          <figure class="gallery-card">
+            <img src="https://picsum.photos/id/250/600/400" alt="Nhiếp ảnh" />
+            <figcaption>Nhiếp ảnh & Góc nhìn</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://picsum.photos/id/119/600/400" alt="Lập trình" />
+            <figcaption>Code & Thiết kế giao diện</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://picsum.photos/id/1060/600/400" alt="Cà phê" />
+            <figcaption>Cà phê & Ý tưởng sáng tạo</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Liên hệ -->
+    <section id="contact" class="section">
+      <div class="container contact-wrap">
+        <div class="section-head">
+          <span class="section-tag">Kết nối</span>
+          <h2>Gửi tin nhắn cho mình</h2>
+        </div>
+
+        <form class="glass-box contact-form">
+          <div class="form-row">
+            <input type="text" placeholder="Họ và tên của bạn" required />
+            <input type="email" placeholder="Email liên hệ" required />
+          </div>
+          <textarea rows="4" placeholder="Nội dung lời nhắn..." required></textarea>
+          <button type="submit" class="btn btn-primary">Gửi tin nhắn</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Chân trang (Flexbox) -->
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>© 2026 Cao Khắc Quân • Thiết kế với HTML5, CSS Grid & Flexbox</p>
+      <a href="#">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
